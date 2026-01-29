@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <div class="container mx-auto min-h-screen grid place-content-center gap-4">
+        <div class="accordion border w-96">
+            <div class="head border-b p-3 font-bold text-xl bg-black text-white cursor-pointer relative before:content-['-'] before:absolute before:h-full before:ratio-1x1 before:text-white before:top-0 before:right-0 before:grid before:place-items-center">What is you name?</div>
+            <div class="details px-3 py-3 max-h-max overflow-hidden transition-all duration-500">My name is John.</div>
+        </div>
+        <div class="accordion border w-96">
+            <div class="head border-b p-3 font-bold text-xl hover:bg-gray-300 cursor-pointer relative before:content-['+'] before:absolute before:h-full before:ratio-1x1 before:text-black before:top-0 before:right-0 before:grid before:place-items-center">What is you city?</div>
+            <div class="details px-3 py-0 max-h-0 overflow-hidden transition-all duration-500">My city is New York.</div>
+        </div>
+        <div class="accordion border w-96">
+            <div class="head border-b p-3 font-bold text-xl hover:bg-gray-300 cursor-pointer relative before:content-['+'] before:absolute before:h-full before:ratio-1x1 before:text-black before:top-0 before:right-0 before:grid before:place-items-center">Which class do you study?</div>
+            <div class="details px-3 py-0 max-h-0 overflow-hidden transition-all duration-500">I study in class 10.</div>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
